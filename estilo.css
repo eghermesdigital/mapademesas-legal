@@ -1,0 +1,16 @@
+:root{--bg:#f7f3ec;--card:#fffdf9;--ink:#23211d;--muted:#6a655b;--sage:#46624f;--line:#e2dacb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:40px 20px 72px}
+main{max-width:660px;margin:0 auto}
+nav{display:flex;gap:18px;margin-bottom:32px;font-size:15px}
+h1{font:400 38px/1.15 "Bodoni 72","Bodoni MT",Didot,Georgia,serif;margin:0 0 6px}
+h1 em{color:var(--sage)}
+h2{font-size:18px;margin:32px 0 6px}
+p,li{color:#3a3732;margin:0 0 10px}
+ul{padding-left:20px}
+a{color:var(--sage)}
+.sub{color:var(--muted);font-size:14px;margin-bottom:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin:22px 0}
+.box p:last-child{margin:0}
+.btn{display:inline-block;background:var(--sage);color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:99px;margin-top:6px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
